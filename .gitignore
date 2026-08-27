@@ -1,2 +1,6 @@
 hw*
 .idea
+seminar5_pytorch_lightning_albumentations/dataset
+*.ckpt
+**/checkpoints
+*.pt
